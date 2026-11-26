@@ -9,7 +9,7 @@ Key facts:
 - One engagement takes about four weeks (find, fix, certify) and works from the record the evaluation already produced. Kappa Labs never needs the client's model, systems, credentials or customer data. Every engagement runs under a mutual NDA.
 - Each part of an evaluation is graded TRUSTED, QUALIFIED or NOT SUPPORTED against fixed thresholds that are the same for every client. Where the grade earns one, Kappa Labs issues a numbered certificate with the figure that can safely be quoted and its margin.
 - Built for: AI labs and model developers, AI product companies, banks and insurers, benchmark builders, governments and safety institutes, universities and research groups.
-- Kappa Labs grew out of open-source work on the tools used to evaluate AI: as of 8 November 2026, 85 merged pull requests in other organisations' repositories, 49 of them in AI evaluation and safety tools, including 25 in Microsoft's PyRIT.
+- Kappa Labs grew out of open-source work on the tools used to evaluate AI: as of 26 November 2026, 108 merged pull requests in other organisations' repositories, 68 of them in AI evaluation and safety tools, including 42 in Microsoft's PyRIT.
 - Kappa Labs is the trading name of Sandeep Singh Rai.
 
 ## Team
